@@ -37,6 +37,7 @@ def game():
         move = input()
 
         if theBoard[move] == ' ':
+            theBoard[move] = turn
             count += 1
         else:
             print("that place is already filled.\n mve to which place?")
@@ -88,7 +89,6 @@ def game():
         if count == 9:
             print("\ngame over.\n")
             print(f"U TIED*")
-            break
 
         #to changoing player after eveyr moving
         if turn == 'X':
